@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SCOPE | Spectrum Coordination & Operational Processing Environment</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="logo">S</div><div><h1>SCOPE</h1><p>Spectrum Coordination & Operational Processing Environment</p></div></div>
+  <nav>
+    <a href="#dashboard">Dashboard</a><a href="#licenses">Licenses</a><a href="#requests">Requests</a><a href="#search">Search</a><a href="#map">Map</a><a href="#alerts">Alerts</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="dashboard">
+    <div class="hero-copy">
+      <p class="eyebrow">RF Spectrum Management Platform</p>
+      <h2>Coordinate licenses, frequencies, and operational requests in one environment.</h2>
+      <p>SCOPE is a concept dashboard for spectrum managers and frequency coordinators who need fast access to licensing status, coordination workflows, alerts, and geographic spectrum information.</p>
+      <a class="button" href="#licenses">View Licenses</a>
+    </div>
+    <aside class="panel">
+      <h3>Operational Snapshot</h3>
+      <div class="stat"><span>Active Licenses</span><strong>128</strong></div>
+      <div class="stat"><span>Pending Requests</span><strong>14</strong></div>
+      <div class="stat"><span>Expiring Soon</span><strong>7</strong></div>
+      <div class="stat warning"><span>Conflict Alerts</span><strong>3</strong></div>
+    </aside>
+  </section>
+
+  <section class="grid">
+    <article class="panel">
+      <h3>Recent Activity</h3>
+      <ul><li>CR-2048 moved to review.</li><li>L-8832 expiration updated.</li><li>Potential overlap detected in Region 3.</li></ul>
+    </article>
+    <article class="panel" id="alerts">
+      <h3>Priority Alerts</h3>
+      <div class="alert">Interference conflict detected near Region 3 boundary.</div>
+      <div class="alert">License L-1190 expires within 30 days.</div>
+      <div class="alert">CR-2048 requires documentation.</div>
+    </article>
+  </section>
+
+  <section class="panel" id="licenses">
+    <div class="section-header"><div><p class="eyebrow">License Tracking</p><h2>Manage RF license records</h2></div><input placeholder="Search license, frequency, region..." /></div>
+    <table>
+      <thead><tr><th>License ID</th><th>Frequency</th><th>Region</th><th>Status</th><th>Expiration</th></tr></thead>
+      <tbody>
+        <tr><td>L-8832</td><td>225.500 MHz</td><td>West</td><td><span class="tag active">Active</span></td><td>08/14/2026</td></tr>
+        <tr><td>L-4471</td><td>410.250 MHz</td><td>Central</td><td><span class="tag review">Review</span></td><td>10/02/2026</td></tr>
+        <tr><td>L-1190</td><td>935.750 MHz</td><td>East</td><td><span class="tag expire">Expiring</span></td><td>07/01/2026</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="grid" id="requests">
+    <article class="panel">
+      <p class="eyebrow">Coordination Requests</p><h2>Workflow</h2>
+      <div class="workflow"><span>Submitted</span><span>Under Review</span><span>Coordinated</span><span>Approved</span></div>
+    </article>
+    <article class="panel" id="search">
+      <p class="eyebrow">Frequency Search</p><h2>Search available spectrum</h2>
+      <label>Frequency Range<input placeholder="225–400 MHz" /></label>
+      <label>Region<select><option>All Regions</option><option>West</option><option>Central</option><option>East</option></select></label>
+      <button>Run Search</button>
+    </article>
+  </section>
+
+  <section class="panel" id="map">
+    <p class="eyebrow">Coordination Map</p><h2>RF Coordination Regions</h2>
+    <div class="map"><span class="zone a">Region A</span><span class="zone b">Region B</span><span class="zone c">Conflict Zone</span></div>
+  </section>
+</main>
+
+<footer>SCOPE concept prototype for GIT 480 Senior Project.</footer>
+<script src="script.js"></script>
+</body>
+</html>
