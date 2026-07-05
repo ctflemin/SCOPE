@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Licenses | SCOPE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="SCOPE home">
+      <img src="images/SCOPE_Logo.png" alt="SCOPE logo" onerror="this.style.display='none';document.querySelector('.logo-fallback').style.display='grid';" />
+      <div class="logo-fallback">S</div>
+      <div>
+        <strong>SCOPE</strong>
+        <span>Spectrum Coordination & Operational Processing Environment</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="" href="index.html">Dashboard</a>
+<a class="active" href="licenses.html">Licenses</a>
+<a class="" href="requests.html">Requests</a>
+<a class="" href="search.html">Frequency Search</a>
+<a class="" href="map.html">Map</a>
+<a class="" href="details.html">License Details</a>
+<a class="" href="alerts.html">Alerts</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    
+<section class="page-heading">
+  <p class="eyebrow">License Tracking</p>
+  <h1>Manage RF license records</h1>
+  <p>Search, filter, and review RF license records by frequency, region, status, owner, and expiration date.</p>
+</section>
+
+<section class="panel">
+  <div class="section-header">
+    <div>
+      <h2>License Records</h2>
+      <p>Use the search bar and status filters to narrow the license table.</p>
+    </div>
+    <label class="search-box"><span class="sr-only">Search licenses</span><input id="licenseSearch" type="search" placeholder="Search license, frequency, region..."></label>
+  </div>
+  <div class="filter-row">
+    <button class="filter-button active-filter" data-filter="all">All</button>
+    <button class="filter-button" data-filter="Active">Active</button>
+    <button class="filter-button" data-filter="Review">Review</button>
+    <button class="filter-button" data-filter="Expiring">Expiring</button>
+  </div>
+  <div class="table-wrap">
+    <table id="licenseTable">
+      <caption>RF license records</caption>
+      <thead><tr><th>License ID</th><th>Frequency</th><th>Region</th><th>Status</th><th>Expiration</th><th>Owner</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr data-status="Active"><td>L-8832</td><td>225.500 MHz</td><td>West</td><td><span class="tag active">Active</span></td><td>08/14/2026</td><td>Operations</td><td><a href="details.html">View</a></td></tr>
+        <tr data-status="Review"><td>L-4471</td><td>410.250 MHz</td><td>Central</td><td><span class="tag review">Review</span></td><td>10/02/2026</td><td>Engineering</td><td><a href="details.html">View</a></td></tr>
+        <tr data-status="Expiring"><td>L-1190</td><td>935.750 MHz</td><td>East</td><td><span class="tag expire">Expiring</span></td><td>07/01/2026</td><td>Field Team</td><td><a href="details.html">View</a></td></tr>
+        <tr data-status="Active"><td>L-6720</td><td>1435.000 MHz</td><td>Southwest</td><td><span class="tag active">Active</span></td><td>11/21/2026</td><td>Test Range</td><td><a href="details.html">View</a></td></tr>
+        <tr data-status="Review"><td>L-5208</td><td>1780.250 MHz</td><td>Northwest</td><td><span class="tag review">Review</span></td><td>09/18/2026</td><td>Coordination</td><td><a href="details.html">View</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+  </main>
+
+  <footer>
+    <p>SCOPE concept prototype for GIT 480 Senior Project.</p>
+    <p><small>Mock data is used for demonstration only. No live FCC or RF database is connected.</small></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

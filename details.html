@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>License Details | SCOPE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="SCOPE home">
+      <img src="images/SCOPE_Logo.png" alt="SCOPE logo" onerror="this.style.display='none';document.querySelector('.logo-fallback').style.display='grid';" />
+      <div class="logo-fallback">S</div>
+      <div>
+        <strong>SCOPE</strong>
+        <span>Spectrum Coordination & Operational Processing Environment</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="" href="index.html">Dashboard</a>
+<a class="" href="licenses.html">Licenses</a>
+<a class="" href="requests.html">Requests</a>
+<a class="" href="search.html">Frequency Search</a>
+<a class="" href="map.html">Map</a>
+<a class="active" href="details.html">License Details</a>
+<a class="" href="alerts.html">Alerts</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    
+<section class="page-heading">
+  <p class="eyebrow">License Details</p>
+  <h1>Selected Record: L-8832</h1>
+  <p>This page represents the license-detail wireframe, showing deeper information about a selected license record.</p>
+</section>
+
+<section class="grid details-grid">
+  <article class="panel">
+    <h2>License Information</h2>
+    <div class="tabs">
+      <button class="tab active-tab" data-tab="overview">Overview</button>
+      <button class="tab" data-tab="technical">Technical Specs</button>
+      <button class="tab" data-tab="history">History</button>
+    </div>
+    <div class="tab-panel" id="overview"><dl><dt>Frequency</dt><dd>225.500 MHz</dd><dt>Region</dt><dd>West</dd><dt>Status</dt><dd>Active</dd><dt>Owner</dt><dd>Operations</dd></dl></div>
+    <div class="tab-panel hidden" id="technical"><dl><dt>Emission</dt><dd>Digital telemetry</dd><dt>Bandwidth</dt><dd>2.5 MHz</dd><dt>Coordination Notes</dt><dd>No active conflict detected.</dd></dl></div>
+    <div class="tab-panel hidden" id="history"><ul class="activity-list compact"><li><span class="dot success"></span><div><strong>Renewal accepted</strong><small>June 2026</small></div></li><li><span class="dot info"></span><div><strong>Coordination review</strong><small>May 2026</small></div></li></ul></div>
+  </article>
+
+  <article class="panel">
+    <h2>Related Requests</h2>
+    <div class="result-card"><strong>CR-1998</strong><span>Renewal documentation complete</span></div>
+    <div class="result-card"><strong>CR-2012</strong><span>Coordination review closed</span></div>
+  </article>
+</section>
+
+  </main>
+
+  <footer>
+    <p>SCOPE concept prototype for GIT 480 Senior Project.</p>
+    <p><small>Mock data is used for demonstration only. No live FCC or RF database is connected.</small></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

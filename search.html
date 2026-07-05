@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frequency Search | SCOPE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="SCOPE home">
+      <img src="images/SCOPE_Logo.png" alt="SCOPE logo" onerror="this.style.display='none';document.querySelector('.logo-fallback').style.display='grid';" />
+      <div class="logo-fallback">S</div>
+      <div>
+        <strong>SCOPE</strong>
+        <span>Spectrum Coordination & Operational Processing Environment</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="" href="index.html">Dashboard</a>
+<a class="" href="licenses.html">Licenses</a>
+<a class="" href="requests.html">Requests</a>
+<a class="active" href="search.html">Frequency Search</a>
+<a class="" href="map.html">Map</a>
+<a class="" href="details.html">License Details</a>
+<a class="" href="alerts.html">Alerts</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    
+<section class="page-heading">
+  <p class="eyebrow">Frequency Search</p>
+  <h1>Search available spectrum</h1>
+  <p>Search by frequency range, region, service type, and status to preview how a frequency search workflow would function.</p>
+</section>
+
+<section class="grid">
+  <article class="panel">
+    <h2>Search Filters</h2>
+    <form class="search-form">
+      <label>Frequency Range<input id="frequencyRange" placeholder="Example: 225–400 MHz"></label>
+      <label>Region<select id="regionSelect"><option>All Regions</option><option>West</option><option>Central</option><option>East</option><option>Southwest</option></select></label>
+      <label>Service Type<select id="serviceSelect"><option>All Services</option><option>Aviation</option><option>Federal</option><option>Telecommunications</option><option>Test Range</option></select></label>
+      <button type="button" id="runSearch">Run Search</button>
+    </form>
+    <p id="searchResult" class="search-result">Enter a range or select filters to preview search results.</p>
+  </article>
+
+  <article class="panel">
+    <h2>Sample Results</h2>
+    <div class="result-card"><strong>225.500 MHz</strong><span>West Region · Active license on file</span></div>
+    <div class="result-card"><strong>410.250 MHz</strong><span>Central Region · Coordination review required</span></div>
+    <div class="result-card"><strong>935.750 MHz</strong><span>East Region · Expiring license warning</span></div>
+  </article>
+</section>
+
+  </main>
+
+  <footer>
+    <p>SCOPE concept prototype for GIT 480 Senior Project.</p>
+    <p><small>Mock data is used for demonstration only. No live FCC or RF database is connected.</small></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

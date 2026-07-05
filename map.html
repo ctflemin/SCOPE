@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coordination Map | SCOPE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="SCOPE home">
+      <img src="images/SCOPE_Logo.png" alt="SCOPE logo" onerror="this.style.display='none';document.querySelector('.logo-fallback').style.display='grid';" />
+      <div class="logo-fallback">S</div>
+      <div>
+        <strong>SCOPE</strong>
+        <span>Spectrum Coordination & Operational Processing Environment</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="" href="index.html">Dashboard</a>
+<a class="" href="licenses.html">Licenses</a>
+<a class="" href="requests.html">Requests</a>
+<a class="" href="search.html">Frequency Search</a>
+<a class="active" href="map.html">Map</a>
+<a class="" href="details.html">License Details</a>
+<a class="" href="alerts.html">Alerts</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    
+<section class="page-heading">
+  <p class="eyebrow">Coordination Map</p>
+  <h1>Visualize RF coordination regions</h1>
+  <p>The map page translates the wireframe's geographic coordination concept into a visual prototype with regions, markers, and a conflict zone.</p>
+</section>
+
+<section class="panel">
+  <div class="section-header">
+    <div>
+      <h2>United States RF Coordination Map</h2>
+      <p>This map uses a recognizable U.S. outline with state boundaries, sample coordination regions, RF license markers, and a conflict alert area.</p>
+    </div>
+    <div class="legend">
+      <span><i class="legend-dot normal"></i>Active License</span>
+      <span><i class="legend-dot review"></i>Review</span>
+      <span><i class="legend-dot conflict"></i>Conflict</span>
+    </div>
+  </div>
+
+  <div class="real-map-layout">
+    <div class="real-usa-map">
+      <img src="images/usa_coordination_map.svg" alt="Map of the United States showing RF coordination regions and sample license markers" />
+
+      <button class="map-hotspot hotspot-west" data-title="Western Coordination Region" data-text="Sample western operating area with active license L-8832 near Arizona." aria-label="Western Coordination Region"></button>
+      <button class="map-hotspot hotspot-central" data-title="Central Coordination Region" data-text="Sample central review area with license L-4471 under coordination review." aria-label="Central Coordination Region"></button>
+      <button class="map-hotspot hotspot-conflict" data-title="CR-2048 Conflict Alert" data-text="Potential overlap detected near the central/eastern coordination boundary." aria-label="Conflict Alert"></button>
+      <button class="map-hotspot hotspot-east" data-title="Eastern Coordination Region" data-text="Sample eastern operating area with active license L-6720." aria-label="Eastern Coordination Region"></button>
+    </div>
+
+    <aside class="map-info-panel" aria-live="polite">
+      <p class="eyebrow">Selected Area</p>
+      <h3 id="mapInfoTitle">United States Coordination View</h3>
+      <p id="mapInfoText">Hover or tap a marker on the map to preview coordination information.</p>
+      <div class="map-summary">
+        <div><strong>128</strong><span>Active Licenses</span></div>
+        <div><strong>14</strong><span>Pending Requests</span></div>
+        <div><strong>3</strong><span>Conflict Alerts</span></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+  </main>
+
+  <footer>
+    <p>SCOPE concept prototype for GIT 480 Senior Project.</p>
+    <p><small>Mock data is used for demonstration only. No live FCC or RF database is connected.</small></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

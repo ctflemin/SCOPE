@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alerts | SCOPE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="SCOPE home">
+      <img src="images/SCOPE_Logo.png" alt="SCOPE logo" onerror="this.style.display='none';document.querySelector('.logo-fallback').style.display='grid';" />
+      <div class="logo-fallback">S</div>
+      <div>
+        <strong>SCOPE</strong>
+        <span>Spectrum Coordination & Operational Processing Environment</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="" href="index.html">Dashboard</a>
+<a class="" href="licenses.html">Licenses</a>
+<a class="" href="requests.html">Requests</a>
+<a class="" href="search.html">Frequency Search</a>
+<a class="" href="map.html">Map</a>
+<a class="" href="details.html">License Details</a>
+<a class="active" href="alerts.html">Alerts</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    
+<section class="page-heading">
+  <p class="eyebrow">Alerts & Notifications</p>
+  <h1>Review time-sensitive issues</h1>
+  <p>This page highlights expiring licenses, coordination conflicts, and missing documentation.</p>
+</section>
+
+<section class="alert-list">
+  <article class="panel alert-panel priority">
+    <p class="eyebrow">High Priority</p>
+    <h2>Interference Conflict</h2>
+    <p>Potential interference conflict detected near Region 3 boundary. Review map and coordination records.</p>
+    <a class="button secondary" href="map.html">Review Map</a>
+  </article>
+  <article class="panel alert-panel">
+    <p class="eyebrow">Expiration</p>
+    <h2>License L-1190 Expires Soon</h2>
+    <p>This license expires within 30 days. Renewal review is recommended.</p>
+    <a class="button secondary" href="licenses.html">View License</a>
+  </article>
+  <article class="panel alert-panel">
+    <p class="eyebrow">Documentation</p>
+    <h2>CR-2048 Requires Support Documents</h2>
+    <p>Additional documentation is needed before the coordination request can move forward.</p>
+    <a class="button secondary" href="requests.html">View Request</a>
+  </article>
+</section>
+
+  </main>
+
+  <footer>
+    <p>SCOPE concept prototype for GIT 480 Senior Project.</p>
+    <p><small>Mock data is used for demonstration only. No live FCC or RF database is connected.</small></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

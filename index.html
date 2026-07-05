@@ -3,79 +3,85 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SCOPE | Spectrum Coordination & Operational Processing Environment</title>
+  <title>Dashboard | SCOPE</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-<header class="topbar">
-  <div class="brand"><div class="logo">S</div><div><h1>SCOPE</h1><p>Spectrum Coordination & Operational Processing Environment</p></div></div>
-  <nav>
-    <a href="#dashboard">Dashboard</a><a href="#licenses">Licenses</a><a href="#requests">Requests</a><a href="#search">Search</a><a href="#map">Map</a><a href="#alerts">Alerts</a>
-  </nav>
-</header>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-<main>
-  <section class="hero" id="dashboard">
-    <div class="hero-copy">
-      <p class="eyebrow">RF Spectrum Management Platform</p>
-      <h2>Coordinate licenses, frequencies, and operational requests in one environment.</h2>
-      <p>SCOPE is a concept dashboard for spectrum managers and frequency coordinators who need fast access to licensing status, coordination workflows, alerts, and geographic spectrum information.</p>
-      <a class="button" href="#licenses">View Licenses</a>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="SCOPE home">
+      <img src="images/SCOPE_Logo.png" alt="SCOPE logo" onerror="this.style.display='none';document.querySelector('.logo-fallback').style.display='grid';" />
+      <div class="logo-fallback">S</div>
+      <div>
+        <strong>SCOPE</strong>
+        <span>Spectrum Coordination & Operational Processing Environment</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="active" href="index.html">Dashboard</a>
+<a class="" href="licenses.html">Licenses</a>
+<a class="" href="requests.html">Requests</a>
+<a class="" href="search.html">Frequency Search</a>
+<a class="" href="map.html">Map</a>
+<a class="" href="details.html">License Details</a>
+<a class="" href="alerts.html">Alerts</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Home Dashboard</p>
+    <h1>Coordinate licenses, frequencies, and operational requests in one environment.</h1>
+    <p>SCOPE is a web-based dashboard concept designed for spectrum managers and frequency coordinators. It brings together licensing status, coordination requests, geographic information, and operational alerts into a single interface.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="licenses.html">View Licenses</a>
+      <a class="button secondary" href="map.html">Open Coordination Map</a>
     </div>
-    <aside class="panel">
-      <h3>Operational Snapshot</h3>
-      <div class="stat"><span>Active Licenses</span><strong>128</strong></div>
-      <div class="stat"><span>Pending Requests</span><strong>14</strong></div>
-      <div class="stat"><span>Expiring Soon</span><strong>7</strong></div>
-      <div class="stat warning"><span>Conflict Alerts</span><strong>3</strong></div>
-    </aside>
-  </section>
+  </div>
+  <aside class="panel">
+    <p class="eyebrow">Operational Snapshot</p>
+    <h2>Current Status</h2>
+    <div class="stat-grid">
+      <div class="stat"><span>Active Licenses</span><strong>128</strong><small>+8 this quarter</small></div>
+      <div class="stat"><span>Pending Requests</span><strong>14</strong><small>5 awaiting review</small></div>
+      <div class="stat"><span>Expiring Soon</span><strong>7</strong><small>within 30 days</small></div>
+      <div class="stat warning"><span>Conflict Alerts</span><strong>3</strong><small>needs attention</small></div>
+    </div>
+  </aside>
+</section>
 
-  <section class="grid">
-    <article class="panel">
-      <h3>Recent Activity</h3>
-      <ul><li>CR-2048 moved to review.</li><li>L-8832 expiration updated.</li><li>Potential overlap detected in Region 3.</li></ul>
-    </article>
-    <article class="panel" id="alerts">
-      <h3>Priority Alerts</h3>
-      <div class="alert">Interference conflict detected near Region 3 boundary.</div>
-      <div class="alert">License L-1190 expires within 30 days.</div>
-      <div class="alert">CR-2048 requires documentation.</div>
-    </article>
-  </section>
+<section class="grid">
+  <article class="panel">
+    <p class="eyebrow">Recent Activity</p>
+    <h2>Coordination Updates</h2>
+    <ul class="activity-list">
+      <li><span class="dot info"></span><div><strong>CR-2048 moved to review.</strong><small>Coordination team assigned · 12 min ago</small></div></li>
+      <li><span class="dot success"></span><div><strong>L-8832 expiration updated.</strong><small>Renewal window confirmed · 1 hr ago</small></div></li>
+      <li><span class="dot warning-dot"></span><div><strong>Potential overlap detected in Region 3.</strong><small>Map review recommended · 2 hrs ago</small></div></li>
+    </ul>
+  </article>
+  <article class="panel">
+    <p class="eyebrow">Quick Actions</p>
+    <h2>Common Tasks</h2>
+    <div class="quick-actions">
+      <a href="requests.html">Review pending coordination requests</a>
+      <a href="search.html">Search available spectrum</a>
+      <a href="alerts.html">Resolve alerts</a>
+    </div>
+  </article>
+</section>
 
-  <section class="panel" id="licenses">
-    <div class="section-header"><div><p class="eyebrow">License Tracking</p><h2>Manage RF license records</h2></div><input placeholder="Search license, frequency, region..." /></div>
-    <table>
-      <thead><tr><th>License ID</th><th>Frequency</th><th>Region</th><th>Status</th><th>Expiration</th></tr></thead>
-      <tbody>
-        <tr><td>L-8832</td><td>225.500 MHz</td><td>West</td><td><span class="tag active">Active</span></td><td>08/14/2026</td></tr>
-        <tr><td>L-4471</td><td>410.250 MHz</td><td>Central</td><td><span class="tag review">Review</span></td><td>10/02/2026</td></tr>
-        <tr><td>L-1190</td><td>935.750 MHz</td><td>East</td><td><span class="tag expire">Expiring</span></td><td>07/01/2026</td></tr>
-      </tbody>
-    </table>
-  </section>
+  </main>
 
-  <section class="grid" id="requests">
-    <article class="panel">
-      <p class="eyebrow">Coordination Requests</p><h2>Workflow</h2>
-      <div class="workflow"><span>Submitted</span><span>Under Review</span><span>Coordinated</span><span>Approved</span></div>
-    </article>
-    <article class="panel" id="search">
-      <p class="eyebrow">Frequency Search</p><h2>Search available spectrum</h2>
-      <label>Frequency Range<input placeholder="225–400 MHz" /></label>
-      <label>Region<select><option>All Regions</option><option>West</option><option>Central</option><option>East</option></select></label>
-      <button>Run Search</button>
-    </article>
-  </section>
+  <footer>
+    <p>SCOPE concept prototype for GIT 480 Senior Project.</p>
+    <p><small>Mock data is used for demonstration only. No live FCC or RF database is connected.</small></p>
+  </footer>
 
-  <section class="panel" id="map">
-    <p class="eyebrow">Coordination Map</p><h2>RF Coordination Regions</h2>
-    <div class="map"><span class="zone a">Region A</span><span class="zone b">Region B</span><span class="zone c">Conflict Zone</span></div>
-  </section>
-</main>
-
-<footer>SCOPE concept prototype for GIT 480 Senior Project.</footer>
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
